@@ -1,0 +1,66 @@
+2026-02-23 11:08:36,930 - INFO - Could not import comtypes.gen, trying to create it.
+2026-02-23 11:08:36,931 - INFO - Created comtypes.gen directory: 'C:\Users\kadam\OneDrive\Desktop\FACE_RECOGNITION\venv\lib\site-packages\comtypes\gen'
+2026-02-23 11:08:36,931 - INFO - Writing __init__.py file: 'C:\Users\kadam\OneDrive\Desktop\FACE_RECOGNITION\venv\lib\site-packages\comtypes\gen\__init__.py'
+2026-02-23 11:08:36,933 - INFO - Using writeable comtypes cache directory: 'C:\Users\kadam\OneDrive\Desktop\FACE_RECOGNITION\venv\lib\site-packages\comtypes\gen'
+2026-02-23 11:08:36,987 - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-02-23 11:08:36,987 - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-02-23 11:08:37,052 - INFO - # Generating comtypes.gen.SpeechLib
+2026-02-23 11:08:37,053 - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-02-23 11:08:37,053 - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-02-23 11:08:37,065 - INFO - # Generating comtypes.gen.stdole
+2026-02-23 11:08:37,379 - INFO - Connected to MySQL database
+2026-02-23 11:08:37,404 - INFO - Database tables created/verified
+2026-02-23 11:08:37,405 - INFO - VOICE: Warning: no faces found in the database. Please add people first.
+2026-02-23 11:08:37,406 - INFO - VOICE: Starting smart face recognition system. Initializing camera and database.
+2026-02-23 11:08:37,407 - ERROR - TTS error: run loop already started
+2026-02-23 11:08:38,146 - INFO - VOICE: Camera opened successfully.
+2026-02-23 11:08:38,147 - ERROR - TTS error: run loop already started
+2026-02-23 11:08:38,147 - INFO - VOICE: System ready. Camera is on. Press the 'q' key to quit.
+2026-02-23 11:08:38,148 - ERROR - TTS error: run loop already started
+2026-02-23 11:08:38,160 - ERROR - Failed to grab frame
+2026-02-23 11:08:38,170 - INFO - VOICE: Could not read a frame from the camera. Restart the camera or check device drivers.
+2026-02-23 11:08:38,180 - ERROR - TTS error: run loop already started
+2026-02-23 11:08:38,183 - INFO - VOICE: Shutting down the face recognition system. Goodbye.
+2026-02-23 11:08:38,270 - ERROR - TTS error: run loop already started
+2026-02-23 11:08:38,282 - INFO - Face encodings saved to backup file
+2026-02-23 11:08:38,292 - INFO - System shutdown complete
+2026-02-23 11:08:51,596 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\kadam\\OneDrive\\Desktop\\FACE_RECOGNITION\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-23 11:08:51,596 - INFO - Using writeable comtypes cache directory: 'C:\Users\kadam\OneDrive\Desktop\FACE_RECOGNITION\venv\lib\site-packages\comtypes\gen'
+2026-02-23 11:08:51,750 - INFO - Connected to MySQL database
+2026-02-23 11:08:51,766 - INFO - Database tables created/verified
+2026-02-23 11:08:51,766 - INFO - VOICE: Warning: no faces found in the database. Please add people first.
+2026-02-23 11:08:51,774 - INFO - Loaded 0 faces from backup file
+2026-02-23 11:08:51,774 - INFO - VOICE: Starting smart face recognition system. Initializing camera and database.
+2026-02-23 11:08:51,775 - ERROR - TTS error: run loop already started
+2026-02-23 11:08:55,468 - INFO - VOICE: Cannot open camera. Please check the webcam connection and try again.
+2026-02-23 11:08:55,468 - ERROR - TTS error: run loop already started
+2026-02-23 11:10:55,049 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\kadam\\OneDrive\\Desktop\\FACE_RECOGNITION\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-23 11:10:55,049 - INFO - Using writeable comtypes cache directory: 'C:\Users\kadam\OneDrive\Desktop\FACE_RECOGNITION\venv\lib\site-packages\comtypes\gen'
+2026-02-23 11:10:55,202 - INFO - Connected to MySQL database
+2026-02-23 11:10:55,208 - INFO - Database tables created/verified
+2026-02-23 11:10:55,208 - INFO - VOICE: Warning: no faces found in the database. Please add people first.
+2026-02-23 11:10:55,208 - INFO - Loaded 0 faces from backup file
+2026-02-23 11:10:55,216 - INFO - VOICE: Starting smart face recognition system. Initializing camera and database.
+2026-02-23 11:10:55,218 - ERROR - TTS error: run loop already started
+2026-02-23 11:10:55,564 - INFO - VOICE: Camera opened successfully.
+2026-02-23 11:10:55,564 - ERROR - TTS error: run loop already started
+2026-02-23 11:10:55,564 - INFO - VOICE: System ready. Camera is on. Press the 'q' key to quit.
+2026-02-23 11:10:55,564 - ERROR - TTS error: run loop already started
+2026-02-23 11:10:56,634 - ERROR - Failed to grab frame
+2026-02-23 11:10:56,634 - INFO - VOICE: Could not read a frame from the camera. Restart the camera or check device drivers.
+2026-02-23 11:10:56,642 - ERROR - TTS error: run loop already started
+2026-02-23 11:10:56,642 - INFO - VOICE: Shutting down the face recognition system. Goodbye.
+2026-02-23 11:10:56,642 - ERROR - TTS error: run loop already started
+2026-02-23 11:10:56,701 - INFO - Face encodings saved to backup file
+2026-02-23 11:10:56,704 - INFO - System shutdown complete
+2026-02-23 11:23:37,063 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\kadam\\OneDrive\\Desktop\\FACE_RECOGNITION\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-23 11:23:37,063 - INFO - Using writeable comtypes cache directory: 'C:\Users\kadam\OneDrive\Desktop\FACE_RECOGNITION\venv\lib\site-packages\comtypes\gen'
+2026-02-23 11:23:37,396 - INFO - Connected to MySQL database
+2026-02-23 11:23:37,432 - INFO - Database tables created/verified
+2026-02-23 11:23:37,435 - ERROR - Error loading users: 1054 (42S22): Unknown column 'u.samples_count' in 'field list'
+2026-02-23 11:23:37,435 - INFO - VOICE: Database error: 1054 (42S22): Unknown column 'u.samples_count' in 'field list'. Check your database connection and try again.
+2026-02-23 11:23:37,440 - INFO - Loaded 0 faces from backup file
+2026-02-23 11:23:37,440 - INFO - VOICE: Starting smart face recognition system. Initializing camera and database.
+2026-02-23 11:23:37,442 - ERROR - TTS error: run loop already started
+2026-02-23 11:23:37,632 - INFO - VOICE: Cannot open camera. Please check the webcam connection and try again.
+2026-02-23 11:23:37,632 - ERROR - TTS error: run loop already started

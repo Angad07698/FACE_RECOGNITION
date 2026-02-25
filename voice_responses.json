@@ -1,0 +1,29 @@
+{
+    "pronunciations": {
+        "angad": "UNG-gud",
+        "john": "jon",
+        "sarah": "SAIR-ah",
+        "michael": "MY-kel",
+        "david": "DAY-vid",
+        "jennifer": "JEN-ih-fer",
+        "robert": "ROB-ert",
+        "lisa": "LEE-sah"
+    },
+    "responses": {
+        "recognized_once": "Hello {name}, I recognize you.",
+        "recognized_repeat": "Welcome back {name}.",
+        "no_face_detected": "No face detected. Please look at the camera.",
+        "multiple_faces_detected": "Multiple faces detected.",
+        "unknown_face": "Unknown person detected.",
+        "new_face_added": "New face for {name} has been added successfully.",
+        "face_added": "Face added for {name}.",
+        "db_connected": "Database connected successfully. Loading known faces.",
+        "db_empty": "No known faces in database. Please add faces first.",
+        "camera_opened": "Camera opened successfully.",
+        "camera_error": "Error opening camera. Please check your camera connection.",
+        "startup": "Starting smart face recognition system.",
+        "ready": "System ready.",
+        "shutting_down": "Shutting down face recognition system. Goodbye.",
+        "low_light": "Low light conditions detected. Consider turning on more lights."
+    }
+}
