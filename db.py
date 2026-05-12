@@ -5,7 +5,7 @@ try:
     conn = mysql.connector.connect(
         host="localhost",
         user="face_user",           # Use the dedicated user
-        password="Angadkadam07@",   # Your password
+        password="000000",   # Your password
         database="face_db"
     )
     cursor = conn.cursor()
